@@ -7,11 +7,11 @@
 <!-- Header Section with Name and Tagline -->
 <h1 align="center">Hello, I'm Arun Kumar</h1>
 <p align="center" >
-  <strong>Software Engineer</strong> | <strong>Full-Stack MERN Developer</strong> | <strong>Always Learning, Always Building</strong>
+  <strong>Software Engineer</strong> | <strong>Full-Stack MERN Developer</strong> 
 </p>
 
 <!-- Quick Info Section -->
-- **📔 I'm currently learning:** Full Stack Development, GENERATIVE AI
+- **📔 I'm currently learning:** Full Stack Development, Generative AI
 - **🛣️ How to reach me:** <a href="https://www.linkedin.com/in/arun-kumar211/">LinkedIn</a>
 
 <!-- Achievements Section -->
@@ -33,7 +33,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arun-kumar211/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arunk02615@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](arunk02615@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/arunk-web)
 [![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](https://x.com/notyourarun)
 
@@ -48,10 +48,10 @@
   <a href="https://www.geeksforgeeks.org/profile/arunk0jniz?tab=activity"><img src="https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg" height="40" width="125" alt="GeeksforGeeks" /></a>
 </p>
 <p align ="center">
-  <a href = "https://leetcode.com/u/arunkumarr_01/">LeetCode</a> - <strong>1250+ Problems Solved</strong>
+  <a href = "https://leetcode.com/u/arunkumarr_01/">LeetCode</a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href = "https://www.geeksforgeeks.org/profile/arunk0jniz?tab=activity">GeeksforGeeks</a> - <strong>Active Contributor</strong>
+  <a href = "https://www.geeksforgeeks.org/profile/arunk0jniz?tab=activity">GeeksforGeeks</a>
 </p>
 </div>
 
