@@ -21,6 +21,8 @@
 - **Global Rank 1352** in CodeChef Starters 224
 - **Rank 295 (Round 1) & Rank 732 (Round 2)** in CodeClash by Let's Code Community
 - **Cleared The Big Code Contest** by Google — Top 15,000 of 3,00,000+ participants worldwide
+- Ranked in the **top 9 percentile** (top 26,000 of 3,00,000+ participants) in Round 1 of **Adobe India
+Hackathon 2026**, a national-level competitive hackathon event.
 
 <!-- Education Section -->
 ## 🧑‍🎓 Education: 
